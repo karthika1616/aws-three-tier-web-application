@@ -162,7 +162,61 @@ It also strengthened my understanding of troubleshooting real-world cloud connec
 
 ## 11. Project Evidence
 
-The repository includes screenshots of the AWS configurations, application deployment, database integration, and architecture diagram to demonstrate the implementation.
+The following screenshots demonstrate the AWS infrastructure configuration, application deployment, database connectivity, and monitoring performed during this project.
+
+### 11.1 AWS Networking
+
+**VPC Configuration**
+
+![VPC](screenshots/vpc.png)
+
+**Subnets**
+
+![Subnets](screenshots/subnets.png)
+
+**Route Table**
+
+![Route Table](screenshots/route-table.png)
+
+**NAT Gateway**
+
+![NAT Gateway](screenshots/nat-gateway.png)
+
+### 11.2 Compute Infrastructure
+
+**EC2 Instance**
+
+![EC2 Instance](screenshots/ec2-instance.png)
+
+**Running Services**
+
+![Running Services](screenshots/terminal-running-services.png)
+
+### 11.3 Database Configuration
+
+**Amazon RDS Database**
+
+![RDS Database](screenshots/rds-database.png)
+
+**Visitor Records**
+
+![Visitor Records](screenshots/visitor-records.png)
+
+### 11.4 Application Deployment and Testing
+
+**Web Application**
+
+![Web Application](screenshots/web-application.png)
+
+**Localhost Connectivity Test**
+
+![Curl Localhost](screenshots/curl-localhost.png)
+
+### 11.5 Monitoring
+
+**Amazon CloudWatch**
+
+![CloudWatch](screenshots/cloudwatch.png)
 
 ## 12. Conclusion
 
