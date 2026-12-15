@@ -221,3 +221,7 @@ The following screenshots demonstrate the AWS infrastructure configuration, appl
 ## 12. Conclusion
 
 This project helped me understand how individual AWS services work together to build and operate a cloud-hosted web application. By implementing the infrastructure and testing the application-to-database connection, I gained practical exposure to AWS cloud operations and troubleshooting.
+
+## 13. Resource Cleanup
+
+AWS resources were deleted after project implementation and testing to avoid ongoing infrastructure charges.
