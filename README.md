@@ -23,8 +23,8 @@ The project gave me practical experience in deploying cloud infrastructure, conf
 ## 3. AWS Architecture
 
 The architecture diagram below represents the infrastructure implemented for this project.
+[![AWS Three-Tier Architecture](AWS%20Three-Tier%20Architecture.png)](AWS%20Three-Tier%20Architecture.png)
 
-[![AWS Three-Tier Architecture](aws-three-tier-architecture.png)](aws-three-tier-architecture.png)
 **AWS Region:** Asia Pacific (Mumbai) – ap-south-1
 
 ## 4. Technologies and Services Used
